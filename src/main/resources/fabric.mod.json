@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "weaker-day-zombie",
+	"version": "${version}",
+	"name": "Weaker Day Zombie",
+	"description": "Zombies no longer burn in daylight. Instead the sun makes them weak and sluggish, and a small share (~1-2%) of the zombies that spawn at night are replaced by tougher Dusk Zombie variants.",
+	"authors": [
+		"hindustani_gamer_fardin"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/weaker-day-zombie",
+		"sources": "https://github.com/hindustani_gamer_fardin/weaker-day-zombie"
+	},
+	"license": "MIT",
+	"icon": "assets/weaker-day-zombie/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.hindustani_gaamer_fardin.weaker_day_zombie.WeakerDayZombie"
+		],
+		"client": [
+			"com.hindustani_gaamer_fardin.weaker_day_zombie.client.WeakerDayZombieClient"
+		]
+	},
+	"mixins": [
+		"weaker-day-zombie.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.7",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

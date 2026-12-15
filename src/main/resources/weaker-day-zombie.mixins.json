@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "com.hindustani_gaamer_fardin.weaker_day_zombie.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"EntityLoadStateMixin",
+		"MobSunBurnMixin",
+		"ZombieFinalizeSpawnMixin",
+		"ZombieTickMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
